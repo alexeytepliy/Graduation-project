@@ -1,0 +1,29 @@
+:root {
+	--background-header: #c4c4c4;
+    --color-menu: rgb(0, 0, 0);
+    --color-menu-opacity-10: rgb(0, 0, 0, 0.1);
+    --color-menu-opacity: rgb(0, 0, 0, 0.3);
+    --color-address: rgb(0, 0, 0, 0.4);
+    --color-bookmark: rgb(0, 0, 0, 0.46);
+    --color-menu-opacity-80: rgb(0, 0, 0, 0.8);
+    --color-menu-opacity-50: rgb(0, 0, 0, 0.5);
+    --color-menu-opacity-20: rgb(0, 0, 0, 0.2);
+    --color-menu-opacity-65: rgb(0, 0, 0, 0.65);
+    --background-phone: #208b95;
+    --color-sale: rgb(255, 255, 255);
+    --color-sale-opacity: rgb(255, 255, 255, 0.8);
+    --color-sale-opacity-30: rgb(255, 255, 255, 0.3);
+    --color-sale-opacity-40: rgb(255, 255, 255, 0.4);
+    --color-sale-opacity-65: rgb(255, 255, 255, 0.65);
+    --color-text: #595959;
+    --background-list: #aaa;
+    --background-list-opacity: rgb(170, 170, 170, 0.3);
+    --color-line: #e1e1e1;
+    --color-dot: #808080;
+    --color-radio: #222;
+}
+
+:root {
+    --font-family: "Commissioner", sans-serif;
+    --second-family: "Neutral Face", sans-serif;
+}

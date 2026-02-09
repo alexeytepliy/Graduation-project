@@ -1,0 +1,13 @@
+@font-face {
+    font-family: 'NeutralFace';
+    font-weight: normal;
+    font-style: normal;
+    src: local('NeutralFace'), url(./NeutralFace.woff2);
+}
+
+@font-face {
+    font-family: 'NeutralFace';
+    font-weight: bold;
+    font-style: normal;
+    src: local('NeutralFace'), url(./NeutralFaceBold.woff2);
+}
